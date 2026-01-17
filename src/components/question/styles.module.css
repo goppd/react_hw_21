@@ -1,0 +1,40 @@
+.question {
+  margin-bottom: 18px;
+}
+
+.question p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #e4e6eb;
+  cursor: pointer;
+}
+
+.yesActive {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #52c41a;
+  color: white;
+}
+
+.noActive {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+}
